@@ -8,7 +8,7 @@ Thank you for your interest in contributing to **shoyo.work**! Whether you’re 
 2. **Clone your fork**
 
 ```bash
-git clone https://github.com/blazium-engine/shoyo-hostable.git
+git clone https://github.com/blazium-games/shoyo-hostable.git
 cd shoyo-hostable
 ````
 
